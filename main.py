@@ -16,5 +16,5 @@ for l in u:
 o = M[d['mood']]
 r = d['name'] + ', ' + o + '!' + (' I remember ' + ' and '.join(b) + '.' if b else '')
 c = [x[11:] for x in h if x.startswith('companion: ')]
-if c and [x.lower() for x in w(r)] == [x.lower() for x in w(c[-1])]: r += ' ' + o
+if c and [x.lower() for x in w(r)] == [x.lower() for x in w(c[-1])]: r += ' again'
 open('/output/' + i[:-3] + '.out', 'w').write(json.dumps({'reply': r, 'remember': sorted(set(n(d['message'])))}, ensure_ascii=False) + '\n')
